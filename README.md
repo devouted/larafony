@@ -13,7 +13,7 @@
 
 ## ✨ Funkcjonalności
 
-### 🧙 Eloqufony ORM
+### 🧙 Eloqutrine ORM
 Połączenie Eloquent i Doctrine. Twoje modele dziedziczą po obu jednocześnie. Czy to działa? Technicznie tak. Czy powinno? Absolutnie nie.
 
 ```php
@@ -21,6 +21,8 @@ class User extends EloquentModel implements DoctrineEntity
 {
     // Framework sam zdecyduje, którego ORM-a użyć.
     // Zależy od fazy księżyca.
+    // (Nazwa wygrała głosowaniem 4:2 nad "Doctrequent". Dwa głosy
+    //  przeciw należały do tego samego programisty z dwóch kont. Typowe.)
 }
 ```
 
